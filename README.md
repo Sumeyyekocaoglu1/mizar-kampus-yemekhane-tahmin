@@ -42,8 +42,6 @@ mizar-kampus-yemekhane-tahmin/
 ├── requirements.txt
 ├── veri/
 │   └── sample_meals.csv
-└── belgeler/
-    └── sunum_notlari.md
     
 git clone [https://github.com/Sumeyyekocaoglu1/mizar-kampus-yemekhane-tahmin.git](https://github.com/Sumeyyekocaoglu1/mizar-kampus-yemekhane-tahmin.git)
 cd mizar-kampus-yemekhane-tahmin
