@@ -44,3 +44,22 @@ mizar-kampus-yemekhane-tahmin/
 │   └── sample_meals.csv
 └── belgeler/
     └── sunum_notlari.md
+    
+git clone [https://github.com/Sumeyyekocaoglu1/mizar-kampus-yemekhane-tahmin.git](https://github.com/Sumeyyekocaoglu1/mizar-kampus-yemekhane-tahmin.git)
+cd mizar-kampus-yemekhane-tahmin
+pip install -r requirements.txt
+Takım ve İş Bölümü (Mizar)
+Takım Başkanı: Yiğit Özkan
+
+İçerik, Tasarım ve Dokümantasyon: Sümeyye Kocaoğlu (Sumeyyekocaoglu1 dalı)
+
+Kod, Veri ve Modelleme: Samet Sönmez (sametsonmez643 dalı)
+
+Git / Dal (Branch) Akışı
+ana: Projenin temiz ve teslim edilecek ana sürümü.
+
+Sumeyyekocaoglu1: Dokümantasyon, README.md, sunum notları ve tasarım içerikleri.
+
+sametsonmez643: Veri işleme, model eğitimi ve tahmin kodları.
+
+    
