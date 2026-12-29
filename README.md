@@ -49,7 +49,6 @@ git clone [https://github.com/Sumeyyekocaoglu1/mizar-kampus-yemekhane-tahmin.git
 cd mizar-kampus-yemekhane-tahmin
 pip install -r requirements.txt
 Takım ve İş Bölümü (Mizar)
-Takım Başkanı: Yiğit Özkan
 
 İçerik, Tasarım ve Dokümantasyon: Sümeyye Kocaoğlu (Sumeyyekocaoglu1 dalı)
 
