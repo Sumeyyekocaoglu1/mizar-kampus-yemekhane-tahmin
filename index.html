@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mizar Kampüs Yemekhane Tahmin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mizar · Kampüs Yemekhane Tahmin</h1>
+            <p>Menü ve yoğunluk bazlı günlük tahmin ekranı</p>
+        </header>
+
+        <main>
+            <section class="card input-section">
+                <h2>Tahmin Parametreleri</h2>
+                <div class="form-group">
+                    <label for="gun">Gün Seçimi</label>
+                    <select id="gun">
+                        <option value="pazartesi">Pazartesi</option>
+                        <option value="sali">Salı</option>
+                        <option value="carsamba">Çarşamba</option>
+                        <option value="persembe">Perşembe</option>
+                        <option value="cuma">Cuma</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="yemek">Ana Yemek</label>
+                    <select id="yemek">
+                        <option value="orman-kebabi">Orman Kebabı</option>
+                        <option value="kuru-fasulye">Kuru Fasulye</option>
+                        <option value="tavuk-sote">Tavuk Sote</option>
+                        <option value="kofte">Izgara Köfte</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="ogrenci-sayisi">Beklenen Öğrenci Sayısı</label>
+                    <input type="number" id="ogrenci-sayisi" value="1200" min="100" max="5000">
+                </div>
+
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="sinav-haftasi">
+                        <span>Sınav haftası mı?</span>
+                    </label>
+                </div>
+
+                <button id="hesapla-btn" class="btn-primary">Tahmin Hesapla</button>
+            </section>
+
+            <section class="results-grid">
+                <div class="card result-card highlight-green">
+                    <span class="result-label">Tahmini Porsiyon</span>
+                    <div id="porsiyon-sonuc" class="result-value">-</div>
+                    <span class="result-sub">Kişi</span>
+                </div>
+
+                <div class="card result-card highlight-blue">
+                    <span class="result-label">Yoğunluk Durumu</span>
+                    <div id="yogunluk-sonuc" class="result-value">-</div>
+                    <span class="result-sub">Tahmini seviye</span>
+                </div>
+
+                <div class="card result-card">
+                    <span class="result-label">Tahmini Artık</span>
+                    <div id="artik-sonuc" class="result-value">-</div>
+                    <span class="result-sub">Porsiyon</span>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
