@@ -55,7 +55,7 @@ Kod, Veri ve Modelleme: Samet Sönmez (sametsonmez643 dalı)
 Git / Dal (Branch) Akışı
 ana: Projenin temiz ve teslim edilecek ana sürümü.
 
-Sumeyyekocaoglu1: Dokümantasyon, README.md, sunum notları ve tasarım içerikleri.
+Sumeyyekocaoglu1: Dokümantasyon, README.md ve tasarım içerikleri.
 
 sametsonmez643: Veri işleme, model eğitimi ve tahmin kodları.
 
